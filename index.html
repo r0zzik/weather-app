@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Погода — Прогноз по городам</title>
+</head>
+<body>
+    <main class="app">
+        <div class="weather-card" id="weather-card">
+            <!-- Поиск города -->
+            <form action="" class="search-form" id="search-form" autocomplete="off">
+                <input type="text" class="search-form__input" id="city-input" placeholder="Введите город (например, Новосибирск)...">
+                <button type="submit" class="search-form__btn">Найти</button>
+            </form>
+
+            <!-- Статус загрузки или ошибки -->
+            <p class="status-text" id="status-text" hidden></p>
+
+            <!-- Основная информация о погоде -->
+            <div class="weather-info" id="weather-info">
+                <div class="weather-info__top">
+                    <div>
+                        <h1 class="weather-info__city" id="city-name">Новосибирск</h1>
+                        <p class="weather-info__desc" id="weather-desc">Загрузка...</p>
+                    </div>
+                    <button type="button" class="fav-btn" id="fav-btn" title="Добавить в избранное">☆</button>
+                </div>
+
+                <div class="weather-info__temp" id="weather-temp">--°</div>
+
+                <div class="weather-info__details">
+                    <span>Ветер: <strong id="weather-wind">-- км/ч</strong></span>
+                    <span>Ощущается: <strong id="weather-feels">--°</strong></span>
+                </div>
+            </div>
+
+            <!-- Избранные города -->
+            <div class="favorites" id="favorites-list"></div>
+        </div>
+    </main>
+
+    <script src="./app.js"></script>
+</body>
+</html>
